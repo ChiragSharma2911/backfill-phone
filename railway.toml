@@ -1,3 +1,4 @@
 [deploy]
 startCommand = "node index.js"
 restartPolicyType = "never"
+cronSchedule = "45 10 5 6 *"
